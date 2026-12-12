@@ -95,7 +95,7 @@ The documentary [Coded Bias](https://www.codedbias.com/) and the video [Are We A
 
 In this reflection, please comment on the extent to which you believe AI could be responsibly deployed to avoid, mitigate, and audit for potential harms.  Do you think it is more likely that the AI will harm people directly, or, rather, will the people interpreting the decisions made by AI present a greater risk?  Have you experienced bias from automated systems in your own life?  How can technologists better ensure that their systems mitigate these risks prior to deployment?  Cite at least two examples (at least one each from *Coded Bias* and from *Are We Automating Racism?*) in your discussion.
 
-**Our task:** Consider the [Ursinus Questions](https://www.ursinus.edu/quest/the-questions/).  Organize your reflection with one section dedicated to each question.  Here are a few prompts to consider for each section (however, you are welcome to come up with your own instead!):
+**Our task:** Consider the [Ursinus Questions](https://www.ursinus.edu/open-questions/).  Organize your reflection with one section dedicated to each question.  Here are a few prompts to consider for each section (however, you are welcome to come up with your own instead!):
 
 1. **Understanding Bias in AI (Ursinus Question: What should matter to me?):**
    - Analyze the biases depicted in both "Coded Bias" and "Are We Automating Racism." How do these biases manifest in AI systems, and why should they matter to individuals, communities, and society at large?

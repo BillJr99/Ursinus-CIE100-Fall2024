@@ -57,11 +57,11 @@ info:
     <div style="width: 100%; display: table; border-collapse:separate; border-spacing:5px;">
     <div style="width: 100%; display: table-row;">
         <div style="display: table-cell; padding:5px; width:33%;">
-            <a title="either de:Siegmund Labisch (1863–1942) or Paul Wittkowsky (1892–1949)[1], Public domain, via Wikimedia Commons" href="https://commons.wikimedia.org/wiki/File:Szenebild_aus_Lysistrata_von_Aristophanes_Max_Reinhardt_1920.jpg"><img width="100%" alt="Szenebild aus Lysistrata von Aristophanes Max Reinhardt 1920" src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Szenebild_aus_Lysistrata_von_Aristophanes_Max_Reinhardt_1920.jpg/512px-Szenebild_aus_Lysistrata_von_Aristophanes_Max_Reinhardt_1920.jpg"></a>
+            <a title="either de:Siegmund Labisch (1863–1942) or Paul Wittkowsky (1892–1949)[1], Public domain, via Wikimedia Commons" href="https://commons.wikimedia.org/wiki/File:Szenebild_aus_Lysistrata_von_Aristophanes_Max_Reinhardt_1920.jpg"><img width="100%" alt="Szenebild aus Lysistrata von Aristophanes Max Reinhardt 1920" src="https://upload.wikimedia.org/wikipedia/commons/d/df/Szenebild_aus_Lysistrata_von_Aristophanes_Max_Reinhardt_1920.jpg"></a>
         </div>
         <div style="display: table-cell; padding:5px; width:33%;">
             <a title="Jan Saenredam
-    , Public domain, via Wikimedia Commons" href="https://commons.wikimedia.org/wiki/File:Platon_Cave_Sanraedam_1604.jpg"><img width="100%" alt="Platon Cave Sanraedam 1604" src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Platon_Cave_Sanraedam_1604.jpg/512px-Platon_Cave_Sanraedam_1604.jpg"></a>
+    , Public domain, via Wikimedia Commons" href="https://commons.wikimedia.org/wiki/File:Platon_Cave_Sanraedam_1604.jpg"><img width="100%" alt="Platon Cave Sanraedam 1604" src="https://upload.wikimedia.org/wikipedia/commons/b/b1/Platon_Cave_Sanraedam_1604.jpg"></a>
         </div>
         <div style="display: table-cell; padding:5px; width:33%;">
             <a title="School of Rembrandt
@@ -105,11 +105,11 @@ instructors:
 textbooks:
 - title: "Dear Ijeawele, or A Feminist Manifesto in Fifteen Suggestions"
   authors: "Adichie, Chimamanda Ngozi"
-  link: https://www.ursinus.edu/internal/cie/
+  link: https://www.ursinus.edu/academics/common-intellectual-experience/
   isrequired: true 
 - title: "Allegory of the Cave - The Republic of Plato"
   authors: "Plato"
-  link: https://www.ursinus.edu/internal/cie/
+  link: https://www.ursinus.edu/academics/common-intellectual-experience/
   isrequired: true 
 - title: "Analects of Confucius. Readings in Classical Chinese Philosophy"
   edition: "Second Edition"
@@ -762,7 +762,7 @@ Reader, which should be purchased at the campus bookstore.*
 The college recognizes that temporary financial hardships can impact
 students\' access to course materials, as well as their access to
 opportunities on campus. Please contact the CIE Chair, [Diane
-Skorina](https://www.ursinus.edu/live/profiles/382-diane-skorina), if
+Skorina](https://ursinus-archive.livewhale.net/live/profiles/382-diane-skorina), if
 you need assistance.
 
 ### **Writing Fellow**
